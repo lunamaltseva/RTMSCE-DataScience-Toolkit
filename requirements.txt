@@ -1,0 +1,16 @@
+# RTMSCE educational toolkit -- AUCA Center for Civic Engagement (RTMS Civic Engagement).
+# Dependencies. Install with: pip install -r requirements.txt
+# Core dependencies for every script
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.13
+openpyxl>=3.1          # so pandas can read/write .xlsx
+scikit-learn>=1.3      # regression, classification, clustering, dimensionality
+scipy>=1.11            # statistical tests
+statsmodels>=0.14      # time-series decomposition, ARIMA, ACF/PACF, smoothing
+
+# Optional: enable specific scripts.  Comment out anything you don't need.
+squarify>=0.4          # charts/treemap.py
+wordcloud>=1.9         # text/wordcloud.py
+vaderSentiment>=3.3    # text/sentiment.py
